@@ -4,6 +4,9 @@ Pareto Security is a plugin designed principally for Wordpress but will work on 
 
 # How to Use
 
+### Server Requirements
+PHP >= 5.3
+
 ### Wordpress: 
 Add Pareto Security via the provided plugin function.
 Once installed and activated, mouse over Settings and select Pareto Security Dashboard from the drop down menu.
